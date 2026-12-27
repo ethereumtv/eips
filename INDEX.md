@@ -85,7 +85,7 @@
 | [EIP-7702](eips/eip-7702.md) | Give an ordinary account the powers of a smart wallet | Live on mainnet |
 | [EIP-7708](eips/eip-7708.md) | Leave a record of every ETH transfer | Scheduled |
 | [ERC-7710](eips/eip-7710.md) | Letting an app act for you, within limits | Draft |
-| [ERC-7730](eips/eip-7730.md) | Tell people what they are signing | Draft, already in use |
+| [ERC-7730](eips/eip-7730.md) | Tell people what they are signing | Draft |
 | [EIP-7732](eips/eip-7732.md) | Split each block in two, so the network has time for bigger ones | Scheduled |
 | [EIP-7778](eips/eip-7778.md) | Stop refunds from stretching the block limit | Scheduled |
 | [EIP-7805](eips/eip-7805.md) | Make it hard to keep a transaction out | Not scheduled |
