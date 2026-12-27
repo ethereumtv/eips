@@ -1,0 +1,23 @@
+name: Report a mistake
+description: Something on a page is wrong, out of date or hard to understand.
+title: 'Mistake: '
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      placeholder: https://ethereumtv.co/eips/eip-1559
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong?
+      description: Copy the sentence, and say what it should say instead.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A link to the proposal, the specification or an announcement.

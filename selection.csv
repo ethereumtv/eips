@@ -1,0 +1,260 @@
+number,title,status,named,spoken,calls,decision,note
+ERC-20,Token Standard,Final,524,1054,2,page,eips/eip-20.md
+EIP-155,Simple replay attack protection,Final,2,40,0,page,eips/eip-155.md
+EIP-712,Typed structured data hashing and signing,Final,43,131,0,page,eips/eip-712.md
+ERC-721,Non-Fungible Token Standard,Final,204,578,0,page,eips/eip-721.md
+ERC-725,General data key/value store and execution,Draft,12,18,0,page,eips/eip-725.md
+ERC-777,Token Standard,Final,11,33,0,page,eips/eip-777.md
+EIP-1153,Transient storage opcodes,,,,,page,eips/eip-1153.md
+ERC-1155,Multi Token Standard,Final,75,198,0,page,eips/eip-1155.md
+ERC-1271,Standard Signature Validation Method for Contracts,Final,33,74,4,page,eips/eip-1271.md
+EIP-1559,Fee market change for ETH 1.0 chain,,,,,page,eips/eip-1559.md
+ERC-1967,Proxy Storage Slots,Final,7,22,0,page,eips/eip-1967.md
+ERC-2535,"Diamonds, Multi-Facet Proxy",Final,5,9,0,page,eips/eip-2535.md
+EIP-2537,Precompile for BLS12-381 curve operations,,,,,page,eips/eip-2537.md
+ERC-2612,Permit Extension for EIP-20 Signed Approvals,Final,3,13,1,page,eips/eip-2612.md
+EIP-2718,Typed Transaction Envelope,Final,13,28,0,page,eips/eip-2718.md
+EIP-2780,Resource-Based Intrinsic Transaction Gas,,,,,page,eips/eip-2780.md
+EIP-2930,Optional access lists,Final,6,27,0,page,eips/eip-2930.md
+EIP-2935,Serve historical block hashes from state,,,,,page,eips/eip-2935.md
+EIP-2938,Account Abstraction,Withdrawn,10,35,0,page,eips/eip-2938.md
+ERC-2981,NFT Royalty Standard,Final,5,8,0,page,eips/eip-2981.md
+EIP-3074,AUTH and AUTHCALL opcodes,,,,,page,eips/eip-3074.md
+ERC-3643,T-REX - Token for Regulated EXchanges,Final,20,37,0,page,eips/eip-3643.md
+ERC-3668,CCIP Read: Secure offchain data retrieval,Final,18,28,0,page,eips/eip-3668.md
+ERC-4337,Account Abstraction Using Alt Mempool,,,,,page,eips/eip-4337.md
+ERC-4361,Sign-In with Ethereum,Final,15,15,0,page,eips/eip-4361.md
+EIP-4444,Bound Historical Data in Execution Clients,Draft,25,26,3,page,eips/eip-4444.md
+ERC-4626,Tokenized Vaults,Final,54,102,0,page,eips/eip-4626.md
+EIP-4788,Beacon block root in the EVM,,,,,page,eips/eip-4788.md
+ERC-4804,Web3 URL to EVM Call Message Translation,Final,15,18,0,page,eips/eip-4804.md
+EIP-4844,Shard Blob Transactions,,,,,page,eips/eip-4844.md
+EIP-4895,Beacon chain push withdrawals as operations,,,,,page,eips/eip-4895.md
+ERC-5192,Minimal Soulbound NFTs,Final,2,6,0,page,eips/eip-5192.md
+ERC-5564,Stealth Addresses,Final,6,10,2,page,eips/eip-5564.md
+EIP-5656,MCOPY - Memory copying instruction,,,,,page,eips/eip-5656.md
+EIP-5792,Wallet Call API,Final,17,34,2,page,eips/eip-5792.md
+EIP-6110,Supply validator deposits on chain,,,,,page,eips/eip-6110.md
+ERC-6492,Signature Validation for Predeploy Contracts,Final,6,11,0,page,eips/eip-6492.md
+ERC-6551,Non-fungible Token Bound Accounts,Review,23,29,0,page,eips/eip-6551.md
+EIP-6780,SELFDESTRUCT only in same transaction,,,,,page,eips/eip-6780.md
+ERC-6900,Modular Smart Contract Accounts,Draft,15,24,0,page,eips/eip-6900.md
+ERC-6909,Minimal Multi-Token Interface,Final,9,4,0,page,eips/eip-6909.md
+EIP-6963,Multi Injected Provider Discovery,Final,13,18,0,page,eips/eip-6963.md
+EIP-7002,Execution layer triggerable withdrawals,,,,,page,eips/eip-7002.md
+EIP-7044,Perpetually Valid Signed Voluntary Exits,Final,2,7,0,page,eips/eip-7044.md
+EIP-7045,Increase max attestation inclusion slot,Final,1,7,0,page,eips/eip-7045.md
+EIP-7251,Increase the MAX_EFFECTIVE_BALANCE,,,,,page,eips/eip-7251.md
+EIP-7503,Zero-Knowledge Wormholes,Stagnant,10,9,0,page,eips/eip-7503.md
+EIP-7514,Add Max Epoch Churn Limit,Final,9,12,0,page,eips/eip-7514.md
+EIP-7516,BLOBBASEFEE instruction,Final,2,12,0,page,eips/eip-7516.md
+EIP-7549,Move committee index outside Attestation,,,,,page,eips/eip-7549.md
+ERC-7579,Minimal Modular Smart Accounts,Draft,27,40,0,page,eips/eip-7579.md
+EIP-7594,PeerDAS - Peer Data Availability Sampling,,,,,page,eips/eip-7594.md
+EIP-7623,Increase calldata cost,,,,,page,eips/eip-7623.md
+ERC-7683,Cross Chain Intents,Draft,34,60,0,page,eips/eip-7683.md
+EIP-7685,General purpose execution layer requests,,,,,page,eips/eip-7685.md
+EIP-7688,Forward Compatible Consensus Data Structures,,,,,page,eips/eip-7688.md
+EIP-7691,Blob throughput increase,,,,,page,eips/eip-7691.md
+EIP-7692,EVM Object Format (EOFv1) Meta,,,,,page,eips/eip-7692.md
+EIP-7702,Set Code for EOAs,,,,,page,eips/eip-7702.md
+EIP-7708,ETH Transfers Emit a Log,,,,,page,eips/eip-7708.md
+ERC-7710,Smart Contract Delegation,Draft,6,10,1,page,eips/eip-7710.md
+ERC-7730,Structured Data Clear Signing Format,Draft,20,21,1,page,eips/eip-7730.md
+EIP-7732,Enshrined Proposer-Builder Separation,,,,,page,eips/eip-7732.md
+EIP-7778,Block Gas Accounting without Refunds,,,,,page,eips/eip-7778.md
+EIP-7805,Fork-choice enforced Inclusion Lists (FOCIL),,,,,page,eips/eip-7805.md
+EIP-7823,Set upper bounds for MODEXP,,,,,page,eips/eip-7823.md
+EIP-7825,Transaction Gas Limit Cap,,,,,page,eips/eip-7825.md
+EIP-7843,SLOTNUM Opcode,,,,,page,eips/eip-7843.md
+EIP-7851,Code-Controlled EOA Delegation,,,,,page,eips/eip-7851.md
+EIP-7883,ModExp Gas Cost Increase,,,,,page,eips/eip-7883.md
+EIP-7892,Blob Parameter Only Hardforks,,,,,page,eips/eip-7892.md
+EIP-7904,Compute Gas Cost Analysis,Last Call,9,13,1,page,eips/eip-7904.md
+EIP-7906,Transaction Assertions via State Diff Opcode,Draft,6,11,14,page,eips/eip-7906.md
+EIP-7907,Meter Contract Code Size,Draft,12,13,4,page,eips/eip-7907.md
+EIP-7917,Deterministic proposer lookahead,,,,,page,eips/eip-7917.md
+EIP-7918,Blob base fee bounded by execution cost,,,,,page,eips/eip-7918.md
+EIP-7928,Block-Level Access Lists,,,,,page,eips/eip-7928.md
+ERC-7930,Interoperable Addresses,Review,5,10,0,page,eips/eip-7930.md
+EIP-7934,RLP Execution Block Size Limit,,,,,page,eips/eip-7934.md
+EIP-7935,Set default gas limit to 60M,,,,,page,eips/eip-7935.md
+EIP-7939,Count leading zeros (CLZ) opcode,,,,,page,eips/eip-7939.md
+EIP-7951,Precompile for secp256r1 Curve Support,,,,,page,eips/eip-7951.md
+EIP-7954,Increase Maximum Contract Size,,,,,page,eips/eip-7954.md
+EIP-7976,Increase Calldata Floor Cost,,,,,page,eips/eip-7976.md
+EIP-7981,Increase Access List Cost,,,,,page,eips/eip-7981.md
+ERC-7984,Confidential Fungible Token,Draft,8,10,0,page,eips/eip-7984.md
+EIP-7997,Deterministic Factory Contract,,,,,page,eips/eip-7997.md
+ERC-8004,Trustless Agents,Draft,49,59,0,page,eips/eip-8004.md
+EIP-8015,Remove deposit and eth1data fields,Draft,3,6,10,page,eips/eip-8015.md
+EIP-8024,"Backward Compatible SWAPN, DUPN, EXCHANGE",,,,,page,eips/eip-8024.md
+EIP-8025,Optional Execution Proofs,Draft,11,17,5,page,eips/eip-8025.md
+EIP-8037,State Creation Gas Cost Increase,,,,,page,eips/eip-8037.md
+EIP-8038,State-Access Gas Cost Update,,,,,page,eips/eip-8038.md
+EIP-8045,Exclude Slashed Validators from Proposing,,,,,page,eips/eip-8045.md
+EIP-8061,Increase Exit and Consolidation Churn,,,,,page,eips/eip-8061.md
+EIP-8130,Keystore Accounts,Draft,8,9,9,page,eips/eip-8130.md
+EIP-8141,Frame Transaction,,,,,page,eips/eip-8141.md
+EIP-8151,Account Code Restricted ecRecover,,,,,page,eips/eip-8151.md
+EIP-8246,Remove SELFDESTRUCT Burn,,,,,page,eips/eip-8246.md
+EIP-8282,Builder Execution Requests,,,,,page,eips/eip-8282.md
+EIP-8288,In-mempool signature and proof aggregation,Draft,3,15,25,page,eips/eip-8288.md
+EIP-8363,Tapered Issuance Burn,Draft,7,10,3,page,eips/eip-8363.md
+EIP-8365,Disallow new 0x00 validators,,,,,page,eips/eip-8365.md
+EIP-8483,Post-Quantum Material Registration,,,,,page,eips/eip-8483.md
+ERC-165,Standard Interface Detection,Final,5,48,1,left out,"Final, but few talks explain it"
+EIP-8148,Custom sweep threshold for validators,Draft,8,8,15,left out,Not final yet. We will look again
+EIP-86,Abstraction of transaction origin and signature,Stagnant,9,36,0,explained elsewhere,[EIP-2938](eips/eip-2938.md)
+EIP-8411,Fast Execution Payload Broadcast,Draft,3,5,16,left out,Not final yet. We will look again
+EIP-4758,Deactivate SELFDESTRUCT,Draft,4,11,12,explained elsewhere,[EIP-6780](eips/eip-6780.md)
+EIP-3675,Upgrade consensus to Proof-of-Stake,Final,11,20,0,explained elsewhere,[The Merge](upgrades/the-merge.md)
+EIP-2315,Simple Subroutines for the EVM,Withdrawn,10,20,1,left out,No longer pursued
+ERC-7715,Request Permissions from Wallets,Draft,9,20,1,explained elsewhere,[ERC-7710](eips/eip-7710.md)
+EIP-2929,Gas cost increases for state access opcodes,Final,9,18,2,explained elsewhere,[Berlin](upgrades/berlin.md)
+EIP-8253,Bump nonce of zero-nonce storage accounts,Draft,3,7,13,left out,Not final yet. We will look again
+EIP-7610,Revert creation in case of non-empty storage,Last Call,6,14,6,left out,Not final yet. We will look again
+EIP-4488,Transaction calldata gas cost reduction with total calldata limit,Stagnant,7,22,1,explained elsewhere,[EIP-7623](eips/eip-7623.md)
+EIP-1193,Ethereum Provider JavaScript API,Final,9,17,0,explained elsewhere,[EIP-6963](eips/eip-6963.md)
+EIP-8298,SETCODEFROM Code Reuse Instruction,Draft,0,0,16,left out,Not final yet. We will look again
+EIP-7870,Hardware and Bandwidth Recommendations,Living,3,6,10,left out,"About how Ethereum is run or tracked, not a change to it"
+EIP-663,"SWAPN, DUPN and EXCHANGE instructions",Stagnant,5,22,0,explained elsewhere,[EIP-8024](eips/eip-8024.md)
+EIP-8205,Withdrawal credentials preregistration,Draft,4,3,10,left out,Not final yet. We will look again
+EIP-7547,Inclusion lists,Stagnant,6,19,0,explained elsewhere,[EIP-7805](eips/eip-7805.md)
+EIP-1962,EC arithmetic and pairings with runtime definitions,Stagnant,8,15,0,left out,No longer pursued
+EIP-7742,Uncouple blob count between CL and EL,Stagnant,7,16,0,explained elsewhere,[EIP-7892](eips/eip-7892.md)
+ERC-223,Token with transaction handling model,Final,6,18,0,explained elsewhere,[ERC-777](eips/eip-777.md)
+EIP-3540,EOF - EVM Object Format v1,Stagnant,4,21,0,explained elsewhere,[EIP-7692](eips/eip-7692.md)
+EIP-4762,Statelessness gas cost changes,Draft,5,18,0,left out,Not final yet. We will look again
+EIP-8360,TCREATE Opcode,Draft,0,0,12,left out,Not final yet. We will look again
+ERC-2771,Secure Protocol for Native Meta Transactions,Final,7,10,0,left out,"Final, but few talks explain it"
+ERC-191,Signed Data Standard,Final,3,18,0,left out,"Final, but few talks explain it"
+EIP-7716,Anti-Correlation Attestation Penalties,Draft,3,7,5,left out,Not final yet. We will look again
+EIP-7701,Native Account Abstraction,Withdrawn,6,11,0,left out,No longer pursued
+EIP-5757,Process for Approving External Resources,Final,4,15,0,left out,"About how Ethereum is run or tracked, not a change to it"
+EIP-2565,ModExp Gas Cost,Final,6,11,0,explained elsewhere,[Berlin](upgrades/berlin.md)
+EIP-615,Subroutines and Static Jumps for the EVM,Stagnant,4,13,1,left out,No longer pursued
+EIP-8198,Quick Slots,Draft,0,0,11,left out,Not final yet. We will look again
+EIP-3607,Reject transactions from senders with deployed code,Final,3,8,4,left out,"Final, but few talks explain it"
+EIP-8105,Universal Enshrined Encrypted Mempool,Draft,5,11,0,left out,Not final yet. We will look again
+ERC-7828,Interoperable Names,Review,5,11,0,explained elsewhere,[ERC-7930](eips/eip-7930.md)
+EIP-7723,Network Upgrade Inclusion Stages,Last Call,0,13,4,left out,"About how Ethereum is run or tracked, not a change to it"
+ERC-7562,Account Abstraction Validation Scope Rules,Review,6,7,1,left out,Not final yet. We will look again
+EIP-3860,Limit and meter initcode,Final,4,11,1,explained elsewhere,[Shapella](upgrades/shapella.md)
+EIP-2046,Reduced gas cost for static calls made to precompiles,Stagnant,3,15,0,left out,No longer pursued
+ERC-681,URL Format for Transaction Requests,Final,5,11,0,left out,"Final, but few talks explain it"
+EIP-5920,PAY opcode,Draft,0,8,6,left out,Not final yet. We will look again
+EIP-158,State clearing,Final,3,14,0,explained elsewhere,"[Spurious Dragon](upgrades/spurious-dragon.md), under EIP-161, which took its place"
+EIP-145,Bitwise shifting instructions in EVM,Final,5,10,0,explained elsewhere,[Constantinople](upgrades/constantinople.md)
+ERC-7540,Asynchronous ERC-4626 Tokenized Vaults,Final,5,9,0,explained elsewhere,[ERC-4626](eips/eip-4626.md)
+EIP-7709,Read BLOCKHASH from Storage and Update Cost,Draft,0,8,5,left out,Not final yet. We will look again
+ERC-6059,Parent-Governed Nestable Non-Fungible Tokens,Final,3,12,0,left out,"Final, but few talks explain it"
+EIP-2200,Structured Definitions for Net Gas Metering,Final,4,10,0,explained elsewhere,[Istanbul](upgrades/istanbul.md)
+ERC-7007,Verifiable AI-Generated Content Token,Final,5,7,0,left out,"Final, but few talks explain it"
+EIP-5806,Delegate transaction,Stagnant,4,9,0,left out,No longer pursued
+EIP-1884,Repricing for trie-size-dependent opcodes,Final,3,9,1,explained elsewhere,[Istanbul](upgrades/istanbul.md)
+EIP-1283,Net gas metering for SSTORE without dirty maps,Final,3,11,0,explained elsewhere,[Constantinople](upgrades/constantinople.md)
+EIP-210,Blockhash refactoring,Stagnant,3,11,0,left out,No longer pursued
+EIP-8250,Keyed Nonces for Frame Transactions,Draft,0,0,8,left out,Not final yet. We will look again
+EIP-8304,Trustless log and transaction index,Draft,0,7,4,left out,Not final yet. We will look again
+ERC-7786,Cross-Chain Messaging Gateway,Final,5,5,0,left out,"Final, but few talks explain it"
+EIP-7736,Leaf-level state expiry in verkle trees,Stagnant,4,7,0,left out,No longer pursued
+ERC-5773,Context-Dependent Multi-Asset Tokens,Final,4,7,0,left out,"Final, but few talks explain it"
+EIP-3541,Reject new contract code starting with the 0xEF byte,Final,3,9,0,explained elsewhere,[London](upgrades/london.md)
+EIP-1702,Generalized Account Versioning Scheme,Stagnant,3,9,0,left out,No longer pursued
+EIP-8383,Reduce CL Block Retention Window,Draft,0,0,7,left out,Not final yet. We will look again
+EIP-8369,VOPS Profiles for FOCIL Eligibility,Draft,0,0,7,left out,Not final yet. We will look again
+EIP-8279,Block Access List Byte Floor,Draft,0,0,7,left out,Not final yet. We will look again
+EIP-8272,Recent Roots for Frame Transactions,Draft,0,0,7,left out,Not final yet. We will look again
+EIP-4881,Deposit Contract Snapshot Interface,Final,4,6,0,left out,"Final, but few talks explain it"
+ERC-1167,Minimal Proxy Contract,Final,2,10,0,left out,"Final, but few talks explain it"
+EIP-160,EXP cost increase,Final,0,14,0,explained elsewhere,[Spurious Dragon](upgrades/spurious-dragon.md)
+EIP-8070,eth/72 - Sparse Blobpool,Last Call,0,5,4,left out,Not final yet. We will look again
+ERC-7943,uRWA - Universal Real World Asset Interface,Final,4,5,0,left out,"Final, but few talks explain it"
+ERC-7677,Paymaster Web Service Capability,Review,4,5,0,left out,Not final yet. We will look again
+EIP-2028,Transaction data gas cost reduction,Final,0,13,0,explained elsewhere,[Istanbul](upgrades/istanbul.md)
+EIP-8131,Unified Transaction Content Floor,Draft,0,0,6,left out,Not final yet. We will look again
+EIP-8077,eth/XX - announce transactions with nonce,Draft,0,0,6,left out,Not final yet. We will look again
+EIP-7745,Trustless log and transaction index,Draft,3,0,3,left out,Not final yet. We will look again
+EIP-7668,Remove bloom filters,Stagnant,0,0,6,left out,No longer pursued
+EIP-2926,Chunk-Based Code Merkleization,Draft,0,12,0,left out,Not final yet. We will look again
+ERC-1363,Payable Token,Final,3,6,0,left out,"Final, but few talks explain it"
+EIP-1011,Hybrid Casper FFG,Stagnant,0,12,0,left out,No longer pursued
+EIP-7819,SETDELEGATE instruction,Draft,0,5,3,left out,Not final yet. We will look again
+ERC-7201,Namespaced Storage Layout,Final,2,7,0,left out,"Final, but few talks explain it"
+ERC-6220,Composable NFTs utilizing Equippable Parts,Final,3,5,0,left out,"Final, but few talks explain it"
+EIP-4399,Supplant DIFFICULTY opcode with PREVRANDAO,Final,2,7,0,explained elsewhere,[The Merge](upgrades/the-merge.md)
+EIP-4345,Difficulty Bomb Delay to June 2022,Final,3,5,0,left out,"Final, but few talks explain it"
+EIP-3670,EOF - Code Validation,Stagnant,0,11,0,explained elsewhere,"[EIP-7692](eips/eip-7692.md), as a part of EOF"
+ERC-3156,Flash Loans,Final,3,5,0,left out,"Final, but few talks explain it"
+EIP-2124,Fork identifier for chain compatibility checks,Final,0,11,0,left out,"Final, but few talks explain it"
+EIP-1344,ChainID opcode,Final,3,5,0,explained elsewhere,[Istanbul](upgrades/istanbul.md)
+EIP-198,Big integer modular exponentiation,Final,0,11,0,explained elsewhere,[Byzantium](upgrades/byzantium.md)
+EIP-170,Contract code size limit,Final,0,11,0,explained elsewhere,[Spurious Dragon](upgrades/spurious-dragon.md)
+ERC-137,Ethereum Domain Name Service - Specification,Final,2,7,0,left out,"Final, but few talks explain it"
+EIP-8372,Normalized state gas limit,Draft,0,0,5,left out,Not final yet. We will look again
+EIP-8368,CPSB Recalibration for New Gas Limit,Draft,0,0,5,left out,Not final yet. We will look again
+EIP-8252,Execution-Layer Reorg State Retention Window,Draft,0,0,5,left out,Not final yet. We will look again
+EIP-8237,Independent CL/EL Sync,Draft,0,0,5,left out,Not final yet. We will look again
+EIP-8182,Private ETH and ERC-20 Transfers,Draft,3,0,2,left out,Not final yet. We will look again
+EIP-8163,Reserve `EXTENSION (0xae)` opcode,Review,0,0,5,left out,Not final yet. We will look again
+ERC-7811,Wallet Asset Discovery,Draft,5,0,0,left out,Not final yet. We will look again
+ERC-3009,Transfer With Authorization,Draft,0,6,2,left out,Not final yet. We will look again
+ERC-2098,Compact Signature Representation,Final,0,10,0,left out,"Final, but few talks explain it"
+ERC-173,Contract Ownership Standard,Final,0,10,0,left out,"Final, but few talks explain it"
+EIP-161,State trie clearing (invariant-preserving alternative),Final,0,8,1,explained elsewhere,[Spurious Dragon](upgrades/spurious-dragon.md)
+ERC-7785,Onchain registration of chain identifiers,Draft,0,9,0,left out,Not final yet. We will look again
+EIP-7329,ERC/EIP Repository split,Final,0,9,0,left out,"About how Ethereum is run or tracked, not a change to it"
+ERC-4907,"Rental NFT, an Extension of EIP-721",Final,2,5,0,left out,"Final, but few talks explain it"
+EIP-4200,EOF - Static relative jumps,Stagnant,0,9,0,explained elsewhere,"[EIP-7692](eips/eip-7692.md), as a part of EOF"
+ERC-3770,Chain-specific addresses,Draft,0,9,0,left out,Not final yet. We will look again
+ERC-1202,Voting Interface,Review,0,9,0,left out,Not final yet. We will look again
+EIP-8560,Temporarily Disable Attester Slashings,Last Call,0,0,4,left out,Not final yet. We will look again
+EIP-8355,Precompiles for ML-DSA Verification,Draft,0,0,4,left out,Not final yet. We will look again
+EIP-8333,Align Checkpoint with Epoch Boundary Block,Withdrawn,0,0,4,left out,No longer pursued
+EIP-8188,Last-Written Block for Accounts and Slots,Draft,3,0,1,left out,Not final yet. We will look again
+EIP-7979,Call and Return Opcodes for the EVM,Review,0,0,4,left out,Not final yet. We will look again
+ERC-7857,AI Agents NFT with Private Metadata,Final,4,0,0,left out,"Final, but few talks explain it"
+EIP-7773,Hardfork Meta - Glamsterdam,Last Call,0,0,4,left out,"About how Ethereum is run or tracked, not a change to it"
+EIP-3298,Remove storage-clear refund and refund cap,Draft,0,0,4,left out,Not final yet. We will look again
+EIP-2982,Serenity Phase 0,Final,0,8,0,left out,"Final, but few talks explain it"
+ERC-2400,Transaction Receipt URI,Stagnant,4,0,0,left out,No longer pursued
+ERC-2335,BLS12-381 Keystore,Review,2,0,2,left out,Not final yet. We will look again
+EIP-1767,GraphQL interface to Ethereum node data,Stagnant,4,0,0,left out,No longer pursued
+EIP-1108,Reduce alt_bn128 precompile gas costs,Final,0,8,0,explained elsewhere,[Istanbul](upgrades/istanbul.md)
+ERC-7802,Token With Mint/Burn Access Across Chains,Draft,0,7,0,left out,Not final yet. We will look again
+EIP-3085,wallet_addEthereumChain RPC Method,Stagnant,1,5,0,left out,No longer pursued
+EIP-2681,Limit account nonce to 2^64-1,Final,0,7,0,left out,"Final, but few talks explain it"
+EIP-1474,Remote procedure call specification,Stagnant,0,7,0,left out,No longer pursued
+EIP-1057,"ProgPoW, a Programmatic Proof-of-Work",Stagnant,0,7,0,left out,No longer pursued
+EIP-8530,Post-Quantum Consensus Signatures,Draft,0,0,3,left out,Not final yet. We will look again
+EIP-8371,RowDAS - Distributed Blob Reconstruction,Draft,0,0,3,left out,Not final yet. We will look again
+EIP-8261,Gas Limit Schedule,Last Call,0,0,3,left out,Not final yet. We will look again
+EIP-8184,LUCID encrypted mempool,Draft,0,0,3,left out,Not final yet. We will look again
+EIP-8173,Foundations of EVM Control Flow,Review,0,0,3,left out,Not final yet. We will look again
+EIP-8142,Block-in-Blobs (BiB),Draft,0,0,3,left out,Not final yet. We will look again
+EIP-8116,Replace cumulative receipt fields,Draft,0,0,3,left out,Not final yet. We will look again
+EIP-8081,Hardfork Meta - Hegotá,Draft,0,0,3,left out,"About how Ethereum is run or tracked, not a change to it"
+EIP-8058,Contract Bytecode Deduplication Discount,Draft,0,0,3,left out,Not final yet. We will look again
+EIP-7999,Unified multidimensional fee market,Draft,0,0,3,left out,Not final yet. We will look again
+EIP-7885,Precompile for NTT operations,Draft,3,0,0,left out,Not final yet. We will look again
+EIP-7807,SSZ execution blocks,Draft,0,0,3,left out,Not final yet. We will look again
+EIP-7748,State conversion to Verkle Tree,Draft,3,0,0,left out,Not final yet. We will look again
+ERC-5496,Multi-privilege Management NFT Extension,Last Call,3,0,0,left out,Not final yet. We will look again
+ERC-5139,Remote Procedure Call Provider Lists,Stagnant,3,0,0,left out,No longer pursued
+EIP-5069,EIP Editor Handbook,Living,3,0,0,left out,"About how Ethereum is run or tracked, not a change to it"
+EIP-4750,EOF - Functions,Stagnant,0,6,0,left out,No longer pursued
+ERC-3475,Abstract Storage Bonds,Final,3,0,0,left out,"Final, but few talks explain it"
+EIP-3403,Partial removal of refunds,Stagnant,3,0,0,left out,No longer pursued
+ERC-1820,Pseudo-introspection Registry Contract,Final,0,6,0,left out,"Final, but few talks explain it"
+EIP-1706,Disable SSTORE with gasleft lower than call stipend,Withdrawn,0,6,0,left out,No longer pursued
+EIP-1014,Skinny CREATE2,Final,0,6,0,explained elsewhere,[Constantinople](upgrades/constantinople.md)
+EIP-684,Revert creation in case of collision,Final,0,0,3,left out,"Final, but few talks explain it"
+EIP-7706,Separate gas type for calldata,Stagnant,0,5,0,left out,No longer pursued
+EIP-7377,Migration Transaction,Stagnant,0,5,0,left out,No longer pursued
+ERC-5267,Retrieval of EIP-712 domain,Final,0,5,0,left out,"Final, but few talks explain it"
+EIP-3651,Warm COINBASE,Final,2,0,0,explained elsewhere,[Shapella](upgrades/shapella.md)
+EIP-3198,BASEFEE opcode,Final,2,0,0,explained elsewhere,[London](upgrades/london.md)
+EIP-3529,Reduction in refunds,Final,0,0,1,explained elsewhere,[London](upgrades/london.md)
+EIP-152,Add BLAKE2 compression function `F` precompile,Final,0,0,1,explained elsewhere,[Istanbul](upgrades/istanbul.md)
+EIP-140,REVERT instruction,Final,0,0,1,explained elsewhere,[Byzantium](upgrades/byzantium.md)

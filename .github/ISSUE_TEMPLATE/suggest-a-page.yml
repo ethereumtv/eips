@@ -1,0 +1,17 @@
+name: Suggest a page
+description: An EIP, ERC or upgrade that should have a page.
+title: 'Page for: '
+body:
+  - type: input
+    id: number
+    attributes:
+      label: EIP or ERC number, or name of the upgrade
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why should it have a page?
+      description: Where do people meet it? Is there a talk that explains it?
+    validations:
+      required: true
