@@ -6,6 +6,7 @@ ERC-20 is the short list of functions that a token contract offers, so that any 
 Checked on 27 December 2026.
 
 - Official title: Token Standard
+- Proposed: 19 November 2015
 - Authors: Fabian Vogelsteller, Vitalik Buterin
 - [Read it on Ethereum TV](https://ethereumtv.co/eips/eip-20), with every recording
 
